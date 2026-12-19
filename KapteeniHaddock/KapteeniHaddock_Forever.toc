@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Kapteeni Haddock
+## Notes: Huuda satunnainen manaus komennolla /kapteenihaddock.
+## Version: 1.0.0
+## SavedVariables: KapteeniHaddockHistory
+
+Manaukset.lua
+KapteeniHaddock.lua
